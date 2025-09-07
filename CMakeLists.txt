@@ -38,6 +38,7 @@ if(BOOST_MQTT5_MAIN_PROJECT)
     message(STATUS "Cannot find Boost!")
     return()
   endif()
+  message(STATUS "Using boost version " ${Boost_VERSION_STRING})
   target_link_libraries(boost_mqtt5 INTERFACE Boost::headers Threads::Threads)
 else()
   target_link_libraries(
